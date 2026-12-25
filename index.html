@@ -1,30 +1,80 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Radar pré-edital de controle</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
-:root{--f:#eef1ef;--t:#14261f;--s:#53665d;--l:#c5cfc9;--a:#0d6b52;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--f:#101915;--t:#e3ebe6;--s:#9db0a6;--l:#2c3d35;--a:#5fd0ac}}
-body{margin:0 auto;max-width:46rem;padding:1.5rem 1rem;background:var(--f);color:var(--t);font:1rem/1.5 Georgia,serif}
-h1{font-size:1.9rem;line-height:1.15;margin:0}p,small{color:var(--s)}
-select,input{font:inherit;padding:.4rem;margin:0 .4rem .4rem 0;background:var(--f);color:var(--t);border:1px solid var(--l)}
-article{border-top:1px solid var(--l);padding:.9rem 0}a{color:var(--a)}b{margin-right:.6rem}
+:root{--fundo:#f1f4f8;--caixa:#fff;--texto:#14213d;--suave:#56627a;--linha:#d5dce8;--cor:#2747c7;--topo:#14213d;--ok:#12704f;--duvida:#8a5a00;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--fundo:#0e1420;--caixa:#172033;--texto:#e8edf7;--suave:#9ba8c0;--linha:#2a3650;--cor:#8fa6ff;--topo:#0a0f1a;--ok:#62d3a8;--duvida:#f0bd55;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:1.05rem/1.45 "Source Sans 3",system-ui,sans-serif}
+header{background:var(--topo);color:#fff;padding:2.2rem 1rem}
+header div,main{max-width:56rem;margin:auto}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0}
+h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.05}
+header p{margin:.6rem 0 0;color:#c5cde0}
+main{padding:1.2rem 1rem 3rem}
+#fases{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.4rem}
+button{font:inherit;text-align:left;cursor:pointer;background:var(--caixa);color:var(--texto);border:1px solid var(--linha);border-bottom:4px solid var(--linha);border-radius:6px;padding:.6rem .7rem;line-height:1.2}
+button strong{display:block;font:700 1.6rem "Bricolage Grotesque",sans-serif}
+button[aria-pressed=true]{border-color:var(--cor)}
+.filtros{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 1.5rem}
+input,select{font:inherit;padding:.6rem .8rem;border:1px solid var(--linha);border-radius:6px;background:var(--caixa);color:var(--texto)}
+input{flex:1;min-width:14rem}
+h2{font-size:1.1rem;margin:1.5rem 0 .5rem}
+article{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;background:var(--caixa);border:1px solid var(--linha);border-radius:8px;padding:1rem;margin-bottom:.5rem}
+article b{font:700 1.15rem "Bricolage Grotesque",sans-serif;color:var(--cor)}
+article a{color:var(--texto);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+article a:hover{text-decoration:underline}
+small{display:block;margin-top:.35rem;color:var(--suave);font-size:.9rem}
+.sim{color:var(--ok);font-weight:600}.confirmar{color:var(--duvida);font-weight:600}
+@media(max-width:34rem){article{grid-template-columns:1fr;gap:.3rem}}
 </style>
-<h1>Radar pré-edital: tribunais de contas e controladorias</h1>
-<p id="st">Carregando…</p>
-<input id="q" placeholder="Buscar órgão, ex.: TCE-PA" aria-label="Buscar">
-<select id="fs" aria-label="Fase"><option value="">Todas as fases</option></select>
-<select id="sl" aria-label="Salário"><option value="x">R$ 20 mil ou a confirmar</option><option value="sim">Só R$ 20 mil ou mais</option></select>
-<main id="m"></main>
+<header><div><h1>Radar pré-edital<br>Tribunais de contas e controladorias</h1><p id="status">Carregando…</p></div></header>
+<main>
+<div id="fases" aria-label="Filtrar por fase"></div>
+<div class="filtros">
+<input id="busca" placeholder="Buscar órgão, ex.: TCE-PA" aria-label="Buscar órgão">
+<select id="salario" aria-label="Salário"><option value="todos">R$ 20 mil ou a confirmar</option><option value="sim">Só R$ 20 mil ou mais</option></select>
+</div>
+<div id="lista"></div>
+</main>
 <script>
-const $=i=>document.getElementById(i);let D=[];
-function el(t,x){const e=document.createElement(t);e.textContent=x;return e}
-function ver(){const q=$("q").value.toLowerCase(),f=$("fs").value,s=$("sl").value;$("m").textContent="";
-const L=D.filter(i=>i.orgao.toLowerCase().includes(q)&&(!f||i.fase==f)&&(s=="sim"?i.salario=="sim":i.salario!="nao"));
-if(!L.length)$("m").append(el("p","Nenhuma movimentação com esses filtros."));
-for(const i of L){const a=el("article",""),l=el("a",i.titulo);l.href=i.link;l.target="_blank";l.rel="noopener";
-a.append(el("b",i.orgao),el("small",i.fase+", "+new Date(i.data).toLocaleDateString("pt-BR")+(i.salario=="sim"?"":", salário a confirmar")),el("br",""),l);$("m").append(a)}}
-fetch("dados.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{D=d.itens;
-$("st").textContent=d.atualizado?"Última verificação: "+new Date(d.atualizado).toLocaleString("pt-BR")+(d.falhas.length?". Falhou em: "+d.falhas.join(", "):""):"Aguardando a primeira verificação.";
-for(const f of new Set(D.map(i=>i.fase)))$("fs").append(el("option",f));ver()}).catch(()=>$("st").textContent="Não foi possível ler dados.json. Rode o monitor e abra a página pelo GitHub Pages.");
-for(const i of ["q","fs","sl"])$(i).oninput=ver;
-</script></html>
+const $=id=>document.getElementById(id);
+const FASES=["Anúncio ou estudo","Orçamento ou lei","Autorização","Comissão","Termo de referência","Banca"];
+let dados=[],fase="";
+function el(tag,texto,classe){const e=document.createElement(tag);if(texto!=null)e.textContent=texto;if(classe)e.className=classe;return e}
+function mostrar(){
+  const busca=$("busca").value.trim().toLowerCase(),sal=$("salario").value;
+  const base=dados.filter(i=>i.orgao.toLowerCase().includes(busca)&&(sal=="sim"?i.salario=="sim":i.salario!="nao"));
+  $("fases").textContent="";
+  for(const f of FASES){
+    const b=el("button");
+    b.append(el("strong",base.filter(i=>i.fase==f).length),f);
+    b.setAttribute("aria-pressed",fase==f);
+    b.onclick=()=>{fase=fase==f?"":f;mostrar()};
+    $("fases").append(b);
+  }
+  const lista=$("lista");lista.textContent="";
+  const itens=base.filter(i=>!fase||i.fase==fase);
+  if(!itens.length)lista.append(el("p","Nenhuma movimentação com esses filtros."));
+  let mes="";
+  for(const i of itens){
+    const d=new Date(i.data),m=d.toLocaleDateString("pt-BR",{month:"long",year:"numeric"});
+    if(m!=mes){mes=m;lista.append(el("h2",m[0].toUpperCase()+m.slice(1)))}
+    const art=el("article"),corpo=el("div"),a=el("a",i.titulo),info=el("small",i.fase+", "+d.toLocaleDateString("pt-BR")+". ");
+    if(/^https?:/.test(i.link))a.href=i.link;
+    a.target="_blank";a.rel="noopener";
+    info.append(el("span",i.salario=="sim"?"R$ 20 mil ou mais":"Salário a confirmar",i.salario));
+    corpo.append(a,info);art.append(el("b",i.orgao),corpo);lista.append(art);
+  }
+}
+$("busca").oninput=$("salario").onchange=mostrar;
+fetch("dados.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  dados=d.itens;
+  $("status").textContent=d.atualizado?"Última verificação em "+new Date(d.atualizado).toLocaleString("pt-BR"):"Aguardando a primeira verificação.";
+  mostrar();
+}).catch(()=>$("status").textContent="Não foi possível carregar os dados. Abra a página pelo endereço do GitHub Pages.");
+</script>
+</html>
