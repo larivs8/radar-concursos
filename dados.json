@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T19:49:03.672203+00:00",
+ "atualizado": "2026-12-25T20:52:59.685018+00:00",
  "falhas": [],
  "itens": [
   {
@@ -88,6 +88,16 @@
    "salario": "confirmar"
   },
   {
+   "chave": "TCE-RO|tce-ro mantem pagamentos dos totens do detran suspensos e permite reparos para reduzir riscos a populacao",
+   "orgao": "TCE-RO",
+   "fase": "Anúncio ou estudo",
+   "titulo": "TCE-RO mantém pagamentos dos totens do Detran suspensos e permite reparos para reduzir riscos à população - oobservador.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU0NESnBRV2JVaG5GWXNMYl9SdU5GYi1YekdHYXdqVFhxLTZLX1pzMHdYcFNycVpodUY1dXVvblZ0aGdxeDJ6UDF0U19SZkNrWC1wdGRWU0prVC1JVTdDMzM5Ty1ySC1qYmpjbDFvVkRkTU1xeFNESmZaVnlyR2NteTBOdVFJZw?oc=5",
+   "data": "2026-12-22T15:13:00+00:00",
+   "salario": "confirmar",
+   "avisado": "2026-12-25T20:52:59.684967+00:00"
+  },
+  {
    "chave": "TCE-AM|tce-am entra em recesso parcial de 23 de dezembro a 11 de janeiro, com suspensao de prazos",
    "orgao": "TCE-AM",
    "fase": "Anúncio ou estudo",
@@ -116,6 +126,16 @@
    "data": "2026-12-16T11:54:00+00:00",
    "salario": "confirmar",
    "avisado": "2026-12-25T19:49:03.672172+00:00"
+  },
+  {
+   "chave": "CGE-MA|concurso cge ma: edital do unificado ma e suspenso; entenda",
+   "orgao": "CGE-MA",
+   "fase": "Anúncio ou estudo",
+   "titulo": "Concurso CGE MA: edital do Unificado MA é suspenso; entenda - Estratégia Concursos",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oRmZrQnFPUzByYzB4YWhxT0QxU3V0ZWpTTkZoeTJad0E5bDc3ZFk4Q0t2cDMzcVJKeVdCVWJJTWFnS3BoTGNoZG1DVjhIN1daUGpBN2lyeVlJakdtZlVWdEV0ZkxJR2vSAWxBVV95cUxObEVZT0tWblUycTQ4eXlDMTR1TEZqTThzQUI5eXA4TnlLMDdKTzVoQVhiaXRIWHdIeVF3NGhCWllwa1BQMzVCTVRQN3dCM1Z6a1J5ZlZhandSVHBTSXpvR25rZE42aC03RV9PcUc?oc=5",
+   "data": "2026-12-14T08:00:00+00:00",
+   "salario": "confirmar",
+   "avisado": "2026-12-25T20:52:59.684977+00:00"
   },
   {
    "chave": "TCE-MA|concursos unificados no maranhao sao suspensos pelo tce-ma; veja o que motivou a decisao",
