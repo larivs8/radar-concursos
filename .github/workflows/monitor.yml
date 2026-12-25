@@ -1,0 +1,24 @@
+name: Monitorar concursos
+on:
+  schedule: [{cron: "17 */4 * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: monitor
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python monitor.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+      - run: |
+          git config user.name monitor
+          git config user.email monitor@users.noreply.github.com
+          git add dados.json
+          git commit -m "Atualiza movimentações" && git push || true
