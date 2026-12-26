@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-26T08:55:58.460861+00:00",
- "falhas": [],
+ "atualizado": "2026-12-26T13:02:40.948732+00:00",
+ "falhas": [
+  "TCE-AL",
+  "CGE-AL",
+  "CGE-CE",
+  "TCE-ES",
+  "TCE-MT",
+  "TCE-MG",
+  "CGE-PA",
+  "TCE-PB"
+ ],
  "itens": [
   {
    "chave": "TCE-SE|concurso tce se: alese aprova autorizacao para 20 vagas de auditor",
@@ -126,6 +135,15 @@
    "data": "2026-12-16T11:54:00+00:00",
    "salario": "confirmar",
    "avisado": "2026-12-25T19:49:03.672172+00:00"
+  },
+  {
+   "chave": "CGE-MA|concurso cge ma 2027: certame e suspenso! entenda!",
+   "orgao": "CGE-MA",
+   "fase": "Anúncio ou estudo",
+   "titulo": "Concurso CGE MA 2027: certame é suspenso! Entenda! - Magistrar",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11SFNjbm5rOTRkTzFxZS12RFViR21EemRLc0ZLdjNqd0JhTVhjSFRYN0VmUnNqTkpqZEo3VFpsTWtJN1B5c0hWdERmQThMZTF3ZC0wdHU4Yk1hMEQ0c2habG1B?oc=5",
+   "data": "2026-12-15T08:00:00+00:00",
+   "salario": "confirmar"
   },
   {
    "chave": "CGE-MA|concurso cge ma: edital do unificado ma e suspenso; entenda",
