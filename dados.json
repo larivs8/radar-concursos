@@ -1,6 +1,9 @@
 {
- "atualizado": "2026-12-28T09:19:33.930065+00:00",
- "falhas": [],
+ "atualizado": "2026-12-28T13:23:22.960892+00:00",
+ "falhas": [
+  "CGE-AC",
+  "CGE-BA"
+ ],
  "itens": [
   {
    "chave": "TCE-SE|concurso tce se: alese aprova autorizacao para 20 vagas de auditor",
