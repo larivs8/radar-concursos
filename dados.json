@@ -1,11 +1,24 @@
 {
- "atualizado": "2026-12-29T09:11:10.830629+00:00",
+ "atualizado": "2026-12-29T13:16:22.725201+00:00",
  "falhas": [
-  "CGU",
-  "TCE-RO",
-  "TCE-SE"
+  "CGE-AP",
+  "CGE-PR",
+  "TCE-RR",
+  "CGE-RR",
+  "TCE-TO",
+  "TCDF",
+  "CGDF"
  ],
  "itens": [
+  {
+   "chave": "TCE-RJ|concurso tce rj: tribunal projeta nova banca para outubro de 2027",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "Concurso TCE RJ: tribunal projeta nova banca para outubro de 2027 - Qconcursos Folha Dirigida",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVXB4dDB0Y0RpbzJFR1pzb3ZDTXVwejJFaXhFeE5rbXNTZkxqdEsxU2hxUU5ESnF6WWJyTU9fTVExcGNidGlnbDVZSlRvUnJ0VDR1b2h1cmQ5Smx5V05pMUhNbHlULWphdzhaVzdQcWYwakF3b2VjeWJISQ?oc=5",
+   "data": "2026-12-29T12:12:35+00:00",
+   "salario": "sim"
+  },
   {
    "chave": "TCE-RJ|tce rj: banca sera contratada em 2027",
    "orgao": "TCE-RJ",
@@ -120,6 +133,15 @@
    "avisado": "2026-12-25T19:49:03.672166+00:00"
   },
   {
+   "chave": "TCE-RO|seguranca no atendimento: tce-ro mantem pagamentos dos totens do detran suspensos",
+   "orgao": "TCE-RO",
+   "fase": "Anúncio ou estudo",
+   "titulo": "SEGURANÇA NO ATENDIMENTO: TCE-RO mantém pagamentos dos totens do Detran suspensos - Rondoniaovivo.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTU2YjBRVW9lSGRhSzhPVXdqT1BCUXRVTS1tT2MwaEIxRkFmcjZjRmFtcWtGYU0xTGhaaXhoRENERktOYTdCUkxLNEtPQ01iM1ZhNHNFQ1lvNDVKRWo4UldBeDAxMks0dGd4aHZGTmRGMU9NdUg3LVNfUzVOU1NnYUpUTllWdTVVTmw4YUlJdEZ3RjR4enVabzR2eGIwXzNtTXZnU0cxU0p5dDRZNmRMWUE1MU43T2VHd0NHV0U1N2UxQ1kxZ1dUVWpkLUdDZThCVEE?oc=5",
+   "data": "2026-12-22T22:00:00+00:00",
+   "salario": "confirmar"
+  },
+  {
    "chave": "TCE-SE|pl sobre diretrizes orcamentarias autoriza realizacao de concurso no tce/se",
    "orgao": "TCE-SE",
    "fase": "Autorização",
@@ -167,6 +189,16 @@
    "data": "2026-12-16T11:54:00+00:00",
    "salario": "confirmar",
    "avisado": "2026-12-25T19:49:03.672172+00:00"
+  },
+  {
+   "chave": "TCE-MT|apos retorno de maluf e novelli, toffoli autoriza alisson alencar a reassumir cargo no tce-mt",
+   "orgao": "TCE-MT",
+   "fase": "Autorização",
+   "titulo": "Após retorno de Maluf e Novelli, Toffoli autoriza Alisson Alencar a reassumir cargo no TCE-MT - Olhar Direto",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTDRoYjhsOVBubmtFZUczcUJPZWEtNDBhNnVfMGxLbERDMnBfUWFpQnVIOW4xTmR2eFlkYmNtblJYeG81ZjlNNlhtdnlhbHZEeEJ0RXAzTnJFaWpWU2dfNURDOTdBR0hGRFlkbkh2c3N4aHhKblVSdktGSnlVeDdqX2R1Q1lSYWRmU0FrSXNISFVGeHRmMVIzOWFiaHpWd3ZpeE52OUFqc3ZEWnFrY0tyUGc0WmNDeU9POGFuSmZ6WjQxV0szaHZ1U3RCSWRuRTJLSzB5NEY2cmw?oc=5",
+   "data": "2026-12-15T21:50:00+00:00",
+   "salario": "confirmar",
+   "avisado": "2026-12-29T13:16:22.725159+00:00"
   },
   {
    "chave": "CGE-MA|concurso cge ma 2027: certame e suspenso! entenda!",
