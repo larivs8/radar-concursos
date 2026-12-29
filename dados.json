@@ -1,9 +1,26 @@
 {
- "atualizado": "2026-12-28T20:55:55.086441+00:00",
- "falhas": [
-  "TCE-PE"
- ],
+ "atualizado": "2026-12-29T02:04:18.525409+00:00",
+ "falhas": [],
  "itens": [
+  {
+   "chave": "TCE-RJ|tce rj: banca sera contratada em 2027",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "TCE RJ: banca será contratada em 2027 - Monster Concursos",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zWWZXbXR3ajBBNkIzWm5VVFJPNUxsQmo3R05vT0F3aGhtX1M5VWh5N19td0twd3Q5U1p0Y21IZzhNY1dVOG9aMU5nSlRRWVJWT1AwdnBBY0dEeUtoQ0pQTmczQkQ5QXFWeTlEdi1OQjlkT2ZwdFVabWNLWQ?oc=5",
+   "data": "2026-12-29T00:28:38+00:00",
+   "salario": "sim",
+   "avisado": "2026-12-29T02:04:18.525363+00:00"
+  },
+  {
+   "chave": "TCE-RJ|concurso tce rj: contratacao da banca esta prevista para 2027!",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "Concurso TCE RJ: contratação da banca está prevista para 2027! - Blog Gran Cursos Online",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53NlZrbWxFU3lyNW1rVktnOVl0dC1jd2xIUmhLZTlrcEpKcTNkaXhkZFBIb3hoYWIwU0JNZlJielMydjI0YTdXQTFiT2hCRnBBdWhZNC1BeVdzcldBb1YzQU1aMUdYbGRMTWttWmpBdw?oc=5",
+   "data": "2026-12-29T00:11:15+00:00",
+   "salario": "sim"
+  },
   {
    "chave": "TCE-SE|concurso tce se: alese aprova autorizacao para 20 vagas de auditor",
    "orgao": "TCE-SE",
@@ -23,6 +40,15 @@
    "data": "2026-12-23T16:37:30+00:00",
    "salario": "confirmar",
    "avisado": "2026-12-25T19:49:03.672160+00:00"
+  },
+  {
+   "chave": "CGU|cgu institui programa de visitas para estudantes",
+   "orgao": "CGU",
+   "fase": "Anúncio ou estudo",
+   "titulo": "CGU institui programa de visitas para estudantes - Jornal Ponta Grossa",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajVBTmUybWNValhob3F4YmVpd0NTSTRpc1ZfWHRFbkRqYUkzTmJOamEtbGRZRlBBbXpMeUpvMTlLSGZPd1FzMmZYN2hkcnNDbGRBM2p5Y1Q4LXYzV1ZWQ0QycTlaeDU5Z3Q4cnRMaElYb0xqQzBvM2V5clotTlBDTmRyVFdpZXg3Ql9GaE9OUnlMd0lLSmFhTmR4aWlCbGRieXc?oc=5",
+   "data": "2026-12-23T14:28:06+00:00",
+   "salario": "sim"
   },
   {
    "chave": "TCE-SE|concurso tce se: pl autoriza selecao com 20 vagas; entenda!",
