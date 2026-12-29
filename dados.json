@@ -1,15 +1,54 @@
 {
- "atualizado": "2026-12-29T13:16:22.725201+00:00",
+ "atualizado": "2026-12-29T17:01:38.637079+00:00",
  "falhas": [
-  "CGE-AP",
-  "CGE-PR",
+  "TCE-MG",
+  "CGE-MG",
+  "CGE-PI",
+  "TCE-RN",
   "TCE-RR",
-  "CGE-RR",
-  "TCE-TO",
-  "TCDF",
-  "CGDF"
+  "CGE-SC",
+  "TCE-SE",
+  "CGE-SE",
+  "TCM-BA"
  ],
  "itens": [
+  {
+   "chave": "TCE-AM|concurso tce am: autorizado, edital em breve",
+   "orgao": "TCE-AM",
+   "fase": "Autorização",
+   "titulo": "Concurso TCE AM: autorizado, edital em breve - Monster Concursos",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpc3dpQTJjb2FMNlpWeFJDS0xCckI1V0RHSlBmWE5Ba0loMEdULXdYeEF1b3NwOW91VWhGbDM2UlQ5b0RPakp2UnJDX3hBTGlyZHpVTGJkdllMWjZWRTl0N0pZM003a2RuczE5NHZZaTBrUQ?oc=5",
+   "data": "2026-12-29T16:04:14+00:00",
+   "salario": "confirmar",
+   "avisado": "2026-12-29T17:01:38.637039+00:00"
+  },
+  {
+   "chave": "TCE-RJ|concurso tce rj: banca prevista para outubro de 2027!",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "Concurso TCE RJ: banca prevista para outubro de 2027! - Magistrar",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZlZKRDZ6eFl2N21BREFKcU5iUEhLajA1ZGs0WjJFNktNdzVMVWEyMWxjSmk1VTFNS2pXcktsLUczYUhwUTRsbTNQaW9oU01BNDNLdXd6VWkxV0xEUzdVLS1B?oc=5",
+   "data": "2026-12-29T15:36:48+00:00",
+   "salario": "sim"
+  },
+  {
+   "chave": "TCE-RJ|concurso tce rj: contratacao da banca esta prevista para outubro de 2027",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "Concurso TCE RJ: contratação da banca está prevista para outubro de 2027 - Magistrar",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2dzV2NETE9zSmRYS0dsQjI4RFItOUppdF8yenpNeld1Mkk2emZRNTJwTzYwV0plWDRDTzZGdjFnN0FPYldRYVlZbkZ3X29tOGFUQXhxOTdBcmJ2VERtdVFNX1F2V3lDLUthYTF4eGhkdDZCMkVCamJZS1F1NklxLWRvTVdzdGF5eldfd3R0bzA2NHpUdUxkZEhVMVFWZWpYVEVxbHZQQTZSaHNC?oc=5",
+   "data": "2026-12-29T13:54:30+00:00",
+   "salario": "sim"
+  },
+  {
+   "chave": "TCE-RJ|concurso tce rj: banca organizadora aguardada ate outubro!",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "Concurso TCE RJ: banca organizadora aguardada até outubro! - Estratégia Concursos",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORmVoVzBfcTF0QzNOMHQyVi1BNFNkZkpwdzBUQjhLdEY3V3NKRjFTVDk4cnp6anAxZXYxR1RmWjdUSkFMWmU4Wi1QUjFxWi1rSVJQMnRxY2lpNS1lb2VHbmxpVDZYOS1GeGNtcHZYbHVEY2ZRRnBuMHFzTTlrb2xYdGh6VDFRa2hLSW5tc09ZTWktUdIBlwFBVV95cUxNanpoVUdMRDVTVVZDVVFZX0ZTZ3lPcjdxeUc5a0R4eGNwYloxNHNLWnY0OVVXVkYybXdGSE5BRG5ieWE2Zkt4RFdOLWNkZjd2X1RYdnlxaE9JMDFnV29SajlSemN5SFF2S05Ya2IxbXh2UTVxdlEzaHRzWkVVRnJjZEh2NEg3OU5DZ2g2QTd6cXhnQTc1aDdj?oc=5",
+   "data": "2026-12-29T13:45:21+00:00",
+   "salario": "sim"
+  },
   {
    "chave": "TCE-RJ|concurso tce rj: tribunal projeta nova banca para outubro de 2027",
    "orgao": "TCE-RJ",
