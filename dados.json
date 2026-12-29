@@ -1,6 +1,9 @@
 {
- "atualizado": "2026-12-29T02:04:18.525409+00:00",
- "falhas": [],
+ "atualizado": "2026-12-29T06:00:54.404587+00:00",
+ "falhas": [
+  "TCE-CE",
+  "TCE-MT"
+ ],
  "itens": [
   {
    "chave": "TCE-RJ|tce rj: banca sera contratada em 2027",
