@@ -1,14 +1,6 @@
 {
- "atualizado": "2026-12-30T09:03:11.963997+00:00",
- "falhas": [
-  "TCU",
-  "CGE-CE",
-  "TCE-GO",
-  "TCE-MT",
-  "TCE-PA",
-  "CGE-PA",
-  "CGE-PR"
- ],
+ "atualizado": "2026-12-30T13:14:09.844729+00:00",
+ "falhas": [],
  "itens": [
   {
    "chave": "TCE-RJ|concurso tce rj: contratacao da banca e prevista para outubro de 2027",
