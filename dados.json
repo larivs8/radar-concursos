@@ -1,9 +1,13 @@
 {
- "atualizado": "2026-12-30T05:11:48.074156+00:00",
+ "atualizado": "2026-12-30T09:03:11.963997+00:00",
  "falhas": [
-  "CGE-GO",
-  "CGE-MS",
-  "CGE-PE"
+  "TCU",
+  "CGE-CE",
+  "TCE-GO",
+  "TCE-MT",
+  "TCE-PA",
+  "CGE-PA",
+  "CGE-PR"
  ],
  "itens": [
   {
