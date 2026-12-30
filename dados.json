@@ -1,7 +1,18 @@
 {
- "atualizado": "2026-12-30T17:00:08.675034+00:00",
- "falhas": [],
+ "atualizado": "2026-12-30T20:56:38.769015+00:00",
+ "falhas": [
+  "TCE-PE"
+ ],
  "itens": [
+  {
+   "chave": "TCE-SE|concurso tce se: alese autoriza 20 vagas",
+   "orgao": "TCE-SE",
+   "fase": "Autorização",
+   "titulo": "Concurso TCE SE: Alese autoriza 20 vagas - Monster Concursos",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40bi1qQW13aV9pcS0zT1I4OVBwYnU5NnNhRllWNGNOeUJPaDdERmV5SkUtZlFtSnNWSUpnYW9RWm1zTlIwSVR6Z3lqVUxZNmYwQ2hLQ3RRZlEzMWVvQjNmTTJHM2p6SGkzUjV2TWF5TVpUd3BhTThFRkRfOA?oc=5",
+   "data": "2026-12-30T20:32:01+00:00",
+   "salario": "confirmar"
+  },
   {
    "chave": "TCE-RJ|concurso tce rj: contratacao da banca e prevista para outubro de 2027",
    "orgao": "TCE-RJ",
