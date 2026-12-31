@@ -1,13 +1,6 @@
 {
- "atualizado": "2026-12-31T01:17:06.523200+00:00",
- "falhas": [
-  "CGE-AM",
-  "CGE-BA",
-  "CGE-CE",
-  "TCE-MA",
-  "TCE-SE",
-  "CGE-TO"
- ],
+ "atualizado": "2026-12-31T05:10:45.931328+00:00",
+ "falhas": [],
  "itens": [
   {
    "chave": "TCE-BA|tce ba: fgv e banca do novo concurso de 2027",
