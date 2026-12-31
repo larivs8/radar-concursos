@@ -1,12 +1,16 @@
 {
- "atualizado": "2026-12-31T17:01:23.869418+00:00",
- "falhas": [
-  "TCU",
-  "CGE-AL",
-  "TCM-BA",
-  "TCM-GO"
- ],
+ "atualizado": "2026-12-31T20:54:39.908704+00:00",
+ "falhas": [],
  "itens": [
+  {
+   "chave": "TCE-RO|educacao e apoio a alunos em pimenta bueno: tce-ro confirma a legalidade da admissao de seis professores e dois cuidadores",
+   "orgao": "TCE-RO",
+   "fase": "Anúncio ou estudo",
+   "titulo": "Educação e apoio a alunos em Pimenta Bueno: TCE-RO confirma a legalidade da admissão de seis professores e dois cuidadores - Eu Ideal",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUTU0RFV1U0lPWEtfU2NKVG1FVGh0WHVNb2VrVmZFd1d0T0hIUGlMYVlkejhzYVd2RlV3c21GdloxTVYzM2d0cU9Xb0tVSTJHMjJ5ekFKTlVQMmtXUWZ4amJDWkNaTjE0WXpZa25fRXMwVU0wRmVjcXlOeXlucm82dm5uR0hRc09ycWZ5c3hPQndsV0Z3eHJlZDdJWGhxMWJXQzF1TUhqRjVSTU5ocnd5bXF6Z0ZCU1dqZERCMGJYS3B2TG1ReU9ZWWxnZVdOekN4bGcwTUxwcnZrYmpsLVRJem9jTWFIQnM2TGNVUXZsbEpQWi1HX3RleW5GeVpOeHBldTJkbmd6UzhyR3ZkNHF3?oc=5",
+   "data": "2026-12-31T19:30:00+00:00",
+   "salario": "confirmar"
+  },
   {
    "chave": "TCE-BA|tce ba: fgv e banca do novo concurso de 2027",
    "orgao": "TCE-BA",
@@ -98,6 +102,15 @@
    "titulo": "Concurso TCE RJ: contratação da banca está prevista para outubro de 2027 - Magistrar",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2dzV2NETE9zSmRYS0dsQjI4RFItOUppdF8yenpNeld1Mkk2emZRNTJwTzYwV0plWDRDTzZGdjFnN0FPYldRYVlZbkZ3X29tOGFUQXhxOTdBcmJ2VERtdVFNX1F2V3lDLUthYTF4eGhkdDZCMkVCamJZS1F1NklxLWRvTVdzdGF5eldfd3R0bzA2NHpUdUxkZEhVMVFWZWpYVEVxbHZQQTZSaHNC?oc=5",
    "data": "2026-12-29T13:54:30+00:00",
+   "salario": "sim"
+  },
+  {
+   "chave": "TCE-RJ|concurso tce rj: pca preve contratacao de banca para 2027",
+   "orgao": "TCE-RJ",
+   "fase": "Banca",
+   "titulo": "Concurso TCE RJ: PCA prevê contratação de banca para 2027 - Blog Gran Cursos Online",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBobmE2NS1ISjhyWlhQSlk3UDEzTmpvWFRRbWtnRXlUbDhFdkJIT0JwQWcyZ0c0SHFKUFJBZS1EaWNwb3VRT0R1SjhnN1hHSkY3eHJaZVpSRldteUJrMlNCRVVFbw?oc=5",
+   "data": "2026-12-29T13:51:15+00:00",
    "salario": "sim"
   },
   {
