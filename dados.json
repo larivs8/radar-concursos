@@ -1,13 +1,10 @@
 {
- "atualizado": "2026-12-31T13:12:07.433134+00:00",
+ "atualizado": "2026-12-31T17:01:23.869418+00:00",
  "falhas": [
-  "TCE-AC",
-  "TCE-AL",
-  "TCE-AP",
-  "TCE-AM",
-  "CGE-AM",
-  "TCE-ES",
-  "TCM-PA"
+  "TCU",
+  "CGE-AL",
+  "TCM-BA",
+  "TCM-GO"
  ],
  "itens": [
   {
