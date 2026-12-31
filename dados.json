@@ -1,9 +1,33 @@
 {
- "atualizado": "2026-12-30T20:56:38.769015+00:00",
+ "atualizado": "2026-12-31T01:17:06.523200+00:00",
  "falhas": [
-  "TCE-PE"
+  "CGE-AM",
+  "CGE-BA",
+  "CGE-CE",
+  "TCE-MA",
+  "TCE-SE",
+  "CGE-TO"
  ],
  "itens": [
+  {
+   "chave": "TCE-BA|tce ba: fgv e banca do novo concurso de 2027",
+   "orgao": "TCE-BA",
+   "fase": "Banca",
+   "titulo": "TCE BA: FGV é banca do novo concurso de 2027 - Monster Concursos",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xX3NYTGtJbEFUdnpqdENCeUFCMzVULU5iOTBLS1NGQkZTcXFCelctTGZRUHZfcWpLNGVIWFV3UmdwRjNpS09pX1ZrejNmOElBcHhQano0ZHpyQmJZTGJHMEpnR1dvNUxKQmZPcVN2eEt4eXZjY040THFORQ?oc=5",
+   "data": "2026-12-30T23:49:20+00:00",
+   "salario": "confirmar",
+   "avisado": "2026-12-31T01:17:06.523157+00:00"
+  },
+  {
+   "chave": "TCE-RO|tce-ro confirma contratacao de seis professores e dois cuidadores",
+   "orgao": "TCE-RO",
+   "fase": "Anúncio ou estudo",
+   "titulo": "TCE-RO confirma contratação de seis professores e dois cuidadores - Tudo Rondônia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbm1KemR1UHZJald2bWtOU1pCekpRUm1Fa0xWMHFJZ2V3MFg2bWdZVGdac1pZSVJtY3R0V0ZxNUdEcjNwd2dtRWFpYXo2VGZmd0NNSmlpQkNaRVFIbUF3WmNPSDJEYm93TlpBT3Yxb0ZmSlJPeC1EWkJ2OVplWHdjOXk4cUh4TTdNZDVZLW9pa0ROZ3VSeTdoV3BQbkVCUFRDMVN4aEVhTlo0Z2c5d2FfN3BPRk5lVkk?oc=5",
+   "data": "2026-12-30T21:12:00+00:00",
+   "salario": "confirmar"
+  },
   {
    "chave": "TCE-SE|concurso tce se: alese autoriza 20 vagas",
    "orgao": "TCE-SE",
