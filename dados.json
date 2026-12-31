@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-31T09:01:19.566482+00:00",
+ "atualizado": "2026-12-31T13:12:07.433134+00:00",
  "falhas": [
-  "CGU",
-  "CGE-RN",
-  "CGE-RS",
-  "TCE-SC",
-  "TCE-TO",
-  "TCDF",
+  "TCE-AC",
+  "TCE-AL",
+  "TCE-AP",
+  "TCE-AM",
+  "CGE-AM",
+  "TCE-ES",
   "TCM-PA"
  ],
  "itens": [
@@ -36,6 +36,15 @@
    "titulo": "Concurso TCE SE: Alese autoriza 20 vagas - Monster Concursos",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40bi1qQW13aV9pcS0zT1I4OVBwYnU5NnNhRllWNGNOeUJPaDdERmV5SkUtZlFtSnNWSUpnYW9RWm1zTlIwSVR6Z3lqVUxZNmYwQ2hLQ3RRZlEzMWVvQjNmTTJHM2p6SGkzUjV2TWF5TVpUd3BhTThFRkRfOA?oc=5",
    "data": "2026-12-30T20:32:01+00:00",
+   "salario": "confirmar"
+  },
+  {
+   "chave": "TCE-BA|concurso tce ba: novo edital em 2027; fgv e a banca!",
+   "orgao": "TCE-BA",
+   "fase": "Banca",
+   "titulo": "Concurso TCE BA: novo edital em 2027; FGV é a banca! - Estratégia Concursos",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15aG9SYUtvSEtmT3lUOGVRSXUwRVZiVnhCZm4yTTU4N3FGeW5xa3dmRTRHTWU4S0hFeFJXS2ZlaFJLR3VYbmpqeDJmajV5ZVlPSExKN2VKU183LUZnLWtqSE9kaVNNcUXSAWxBVV95cUxQZlN2cG5ycTVYeU9xcXpoSHI5MHNiQmRZczRCZHdYNUFUVXFKZ3d2SThsQ1c1bnFTanYyelk0VVVqT2VWY0d4Qi0xMUxHd0FqdHlNdnhaLVRwWEpleUE1b3doUDNkdU93bTROUFk?oc=5",
+   "data": "2026-12-30T19:08:00+00:00",
    "salario": "confirmar"
   },
   {
