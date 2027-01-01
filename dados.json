@@ -1,16 +1,10 @@
 {
- "atualizado": "2027-01-01T09:02:31.654549+00:00",
+ "atualizado": "2027-01-01T13:11:31.340393+00:00",
  "falhas": [
-  "TCU",
-  "TCE-AM",
-  "TCE-CE",
-  "CGE-CE",
-  "CGE-GO",
-  "TCE-MA",
-  "TCE-PR",
   "TCE-PE",
-  "CGE-PI",
-  "CGE-RN"
+  "TCE-PI",
+  "TCE-RO",
+  "CGE-RR"
  ],
  "itens": [
   {
