@@ -1,11 +1,6 @@
 {
- "atualizado": "2027-01-01T13:11:31.340393+00:00",
- "falhas": [
-  "TCE-PE",
-  "TCE-PI",
-  "TCE-RO",
-  "CGE-RR"
- ],
+ "atualizado": "2027-01-01T16:58:15.158068+00:00",
+ "falhas": [],
  "itens": [
   {
    "chave": "TCE-RO|educacao e apoio a alunos em pimenta bueno: tce-ro confirma a legalidade da admissao de seis professores e dois cuidadores",
